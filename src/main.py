@@ -1248,5 +1248,7 @@ class SwarmSimulation:
 
 if __name__ == "__main__":
     import os
+import utils.transport
+import utils.session
     sim = SwarmSimulation()
     sim.run()
